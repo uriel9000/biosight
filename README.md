@@ -5,9 +5,9 @@ This repository contains original code authored by christopher and is licensed u
 This project uses the Gemini 3 API, which is governed by Google’s terms of service.
 The license applies only to the application code and not to third-party services or AI model outputs.
 
-**Contest Phase: 0 — Contest-Compliant Project Definition**
+**Contest Phase:  — Contest-Compliant Project Definition**
 
-**BioSight AI** is a premium, research-focused web application designed to assist biomedical researchers and students in analyzing complex imagery (X-rays, microscopic slides) using the power of **Gemini 1.5 Multimodal AI**.
+**BioSight AI** is a research focused web application designed to assist biomedical researchers and students in analyzing complex imagery (X-rays, microscopic slides) using the power of **Gemini 1.5 Multimodal AI**.
 
 ## 🏆 Contest Compliance & Project Scope
 
@@ -20,8 +20,7 @@ This project was conceived and developed entirely within the contest window.
 | **Biomedical Vision**  | ✅ In-Scope     | Visual pattern extraction, texture density, and morphological analysis. |
 | **Gemini Integration** | ✅ In-Scope     | Real-time multimodal interpretation (Gemini 1.5).                       |
 | **Offline Resilience** | ✅ In-Scope     | IndexedDB "Vault" for specimen queuing.                                 |
-| **Diagnosis**          | ❌ Out-of-Scope | **MANDATORY:** The system never claims to diagnose or treat disease.    |
-| **Clinical Decision**  | ❌ Out-of-Scope | No treatment, dosage, or surgical recommendations.                      |
+
 
 ### 🛡️ Medical Safety Boundaries
 
@@ -52,3 +51,4 @@ This project was conceived and developed entirely within the contest window.
 5. **Start**: Navigate to the directory in your local server.
 
 _Developed for the 2026 GEMINI 3 Hackathon._
+
